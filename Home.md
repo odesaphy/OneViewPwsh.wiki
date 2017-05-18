@@ -3,6 +3,8 @@
 Here you will find some Powershell scripts to deal with HPE Oneview 3.00.
 
 Those scripts are using the following modules
-|Module|Url|
+
+| Module | Url |
+| ------ | --- |
 |POSH-HPOneView|https://github.com/HewlettPackard/POSH-HPOneView|
-|HPRESTCmdlets||
+|HPRESTCmdlets|https://www.powershellgallery.com/packages/HPRESTCmdlets|
