@@ -8,3 +8,7 @@ Those scripts are using the following modules
 | ------ | --- |
 |POSH-HPOneView|https://github.com/HewlettPackard/POSH-HPOneView|
 |HPRESTCmdlets|https://www.powershellgallery.com/packages/HPRESTCmdlets|
+
+
+**Disclaimer**
+Those scripts are published for educational purposes. Use at your own risk.
