@@ -36,4 +36,4 @@ Get internal disks for server in bay# 8 in the enclosure CZJ00007T1
 -------------------------- EXAMPLE 3 -------------------------- 
 Get-HPEServerDisks -Enclosure CZJ00007T1 -All`
 ```
-Get internal disks for all server in the enclosure CZJ00007T1 
+Get internal disks for all servers in the enclosure CZJ00007T1 
